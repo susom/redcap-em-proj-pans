@@ -2,5 +2,14 @@
     "require": {
         "tecnickcom/tcpdf": "^6.6",
         "setasign/fpdi": "^2.4"
+    },
+    "config": {
+        "policy": {
+            "advisories": {
+                "ignore-id": {
+                    "PKSA-2q83-1815-s24b": "SSRF via remote resources; PrintPDF.php only merges local temp files with FPDI (no writeHTML/Image URLs). tcpdf 7 is not drop-in."
+                }
+            }
+        }
     }
 }
